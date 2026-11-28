@@ -1,6 +1,6 @@
 data.txt
 data.json
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
+
+# env files
+.env*
+!.env.example
